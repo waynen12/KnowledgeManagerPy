@@ -1,0 +1,34 @@
+chatComplete:
+  openAiModel: gpt-4o
+  googleModel: gemini-2.5-flash
+  anthropicModel: claude-3-7-sonnet-20250219
+  ollamaModel: gemma3:12b
+  ollamaBaseUrl: http://localhost:11434
+  textEmbeddingModelName: text-embedding-ada-002
+  defaultTemperature: 0.7
+
+chunking:
+  lineTokens: 60
+  paragraphTokens: 200
+  overlap: 40
+
+vectorStore:
+  provider: Qdrant
+  qdrant:
+    host: localhost
+    httpPort: 6333
+    grpcPort: 6334
+    https: false
+    apiKey: null
+    vectorSize: 1536
+    distance: Cosine
+  mongo:
+    connectionString: ""
+    databaseName: knowledge
+    searchIndexName: vector_index
+
+cors:
+  allowedOrigins:
+    - http://localhost:3000
+  allowedHeaders: ["*"]
+  maxAgeHours: 8

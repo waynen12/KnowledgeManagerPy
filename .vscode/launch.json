@@ -1,0 +1,69 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Uvicorn (module)",
+      "type": "python",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "app.main:app",
+        "--host", "0.0.0.0",
+        "--port", "7040",
+        "--log-level", "debug"
+      ],
+      "justMyCode": true,
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}",
+        "MONGODB_CONNECTION_STRING": "${env:MONGODB_CONNECTION_STRING}",
+        "MONGODB_API_KEY": "${env:MONGODB_API_KEY}",
+        "MONGODB_PUBLIC_API_KEY": "${env:MONGODB_PUBLIC_API_KEY}",
+        "OPENAI_API_KEY": "${env:OPENAI_API_KEY}",
+        "GEMINI_API_KEY": "${env:GEMINI_API_KEY}",
+        "ANTHROPIC_API_KEY": "${env:ANTHROPIC_API_KEY}"
+      }
+    },
+    {
+      "name": "Debug Uvicorn (reload for dev)",
+      "type": "python",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "app.main:app",
+        "--host", "0.0.0.0",
+        "--port", "7040",
+        "--log-level", "debug",
+        "--reload"
+      ],
+      "justMyCode": true,
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}",
+        "MONGODB_CONNECTION_STRING": "${env:MONGODB_CONNECTION_STRING}",
+        "MONGODB_API_KEY": "${env:MONGODB_API_KEY}",
+        "MONGODB_PUBLIC_API_KEY": "${env:MONGODB_PUBLIC_API_KEY}",
+        "OPENAI_API_KEY": "${env:OPENAI_API_KEY}",
+        "GEMINI_API_KEY": "${env:GEMINI_API_KEY}",
+        "ANTHROPIC_API_KEY": "${env:ANTHROPIC_API_KEY}"
+      }
+    },
+    {
+      "name": "Python: FastAPI (run app.main directly)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/app/main.py",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}",
+        "MONGODB_CONNECTION_STRING": "${env:MONGODB_CONNECTION_STRING}",
+        "MONGODB_API_KEY": "${env:MONGODB_API_KEY}",
+        "MONGODB_PUBLIC_API_KEY": "${env:MONGODB_PUBLIC_API_KEY}",
+        "OPENAI_API_KEY": "${env:OPENAI_API_KEY}",
+        "GEMINI_API_KEY": "${env:GEMINI_API_KEY}",
+        "ANTHROPIC_API_KEY": "${env:ANTHROPIC_API_KEY}"
+      }
+    }
+  ]
+}
